@@ -1,0 +1,67 @@
+1
+00:00:00,050 --> 00:00:01,328
+Is your Windows PC
+
+2
+00:00:01,328 --> 00:00:02,776
+feeling slow?
+
+3
+00:00:02,776 --> 00:00:04,117
+Here are three quick
+
+4
+00:00:04,117 --> 00:00:05,222
+fixes you can run
+
+5
+00:00:05,222 --> 00:00:06,691
+right now.
+
+6
+00:00:06,691 --> 00:00:07,178
+First,
+
+7
+00:00:07,178 --> 00:00:08,992
+press Control Shift Escape
+
+8
+00:00:08,992 --> 00:00:10,381
+to open Task Manager
+
+9
+00:00:10,381 --> 00:00:12,498
+and disable heavy startup
+
+10
+00:00:12,498 --> 00:00:12,998
+apps.
+
+11
+00:00:12,998 --> 00:00:13,406
+Next,
+
+12
+00:00:13,406 --> 00:00:14,905
+run sfc scannow inside
+
+13
+00:00:14,905 --> 00:00:17,082
+PowerShell to repair corrupted
+
+14
+00:00:17,082 --> 00:00:19,557
+system files automatically.
+
+15
+00:00:19,557 --> 00:00:21,103
+Follow RJ TechCare for
+
+16
+00:00:21,103 --> 00:00:22,917
+practical Windows tips and
+
+17
+00:00:22,917 --> 00:00:24,995
+visit rjtechcare.tech today.

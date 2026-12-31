@@ -1,0 +1,510 @@
+{
+  "projectId": "sample-powershell-commands",
+  "title": "Five Useful PowerShell Commands",
+  "topic": "PowerShell Commands for IT Admins",
+  "templateId": "powershell-commands",
+  "theme": "cyber",
+  "language": "en",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInSeconds": 35,
+  "scenes": [
+    {
+      "id": "p1",
+      "badge": "POWERSHELL PRO",
+      "title": "5 Useful PowerShell Commands",
+      "subtitle": "Save hours of IT troubleshooting",
+      "narration": "Stop clicking through endless menus. Here are five PowerShell commands every IT pro uses.",
+      "visualType": "title",
+      "startTime": 0,
+      "duration": 6,
+      "transition": "fade",
+      "object3d": "cube",
+      "triggerKeywords": [
+        "PowerShell"
+      ]
+    },
+    {
+      "id": "p2",
+      "badge": "DIAGNOSTICS",
+      "title": "Top CPU & Memory Apps",
+      "narration": "Use Get-Process sorted by CPU to catch runaway apps, and Clear-DnsClientCache to fix broken domains.",
+      "visualType": "terminal",
+      "startTime": 6,
+      "duration": 11,
+      "transition": "slide-up",
+      "terminalLines": [
+        {
+          "type": "cmd",
+          "text": "Get-Process | Sort CPU -Desc | Select -First 5",
+          "appearAt": 0.3
+        },
+        {
+          "type": "cmd",
+          "text": "Clear-DnsClientCache",
+          "appearAt": 3.0
+        },
+        {
+          "type": "cmd",
+          "text": "Test-NetConnection google.com -Port 443",
+          "appearAt": 5.0
+        },
+        {
+          "type": "success",
+          "text": "TcpTestSucceeded : True",
+          "appearAt": 7.2
+        }
+      ],
+      "triggerKeywords": [
+        "Get-Process",
+        "DNS"
+      ]
+    },
+    {
+      "id": "p3",
+      "badge": "CHEAT SHEET",
+      "title": "All 5 Commands at a Glance",
+      "narration": "Also keep Get-Service and systeminfo ready to audit services and Windows specs instantly.",
+      "visualType": "checklist",
+      "startTime": 17,
+      "duration": 11,
+      "transition": "slide-left",
+      "bullets": [
+        "Get-Process — Spot CPU hogs",
+        "Clear-DnsClientCache — Flush stale DNS",
+        "Test-NetConnection — Verify open ports",
+        "Get-Service — Check service health",
+        "systeminfo — Instant OS & RAM summary"
+      ],
+      "triggerKeywords": [
+        "Windows"
+      ]
+    },
+    {
+      "id": "p4",
+      "badge": "RJ TECHCARE",
+      "title": "Save This PowerShell Guide",
+      "subtitle": "More scripts at rjtechcare.tech",
+      "narration": "Save this post and follow RJ TechCare for more automation scripts.",
+      "visualType": "cta",
+      "startTime": 28,
+      "duration": 7,
+      "transition": "zoom"
+    }
+  ],
+  "words": [
+    {
+      "word": "Stop",
+      "start": 0.15,
+      "end": 0.524,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "clicking",
+      "start": 0.554,
+      "end": 0.927,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "through",
+      "start": 0.957,
+      "end": 1.331,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "endless",
+      "start": 1.361,
+      "end": 1.734,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "menus.",
+      "start": 1.764,
+      "end": 2.138,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Here",
+      "start": 2.168,
+      "end": 2.541,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "are",
+      "start": 2.571,
+      "end": 2.945,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "five",
+      "start": 2.975,
+      "end": 3.349,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "PowerShell",
+      "start": 3.379,
+      "end": 3.752,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "commands",
+      "start": 3.782,
+      "end": 4.156,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "every",
+      "start": 4.186,
+      "end": 4.559,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "IT",
+      "start": 4.589,
+      "end": 4.963,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "pro",
+      "start": 4.993,
+      "end": 5.366,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "uses.",
+      "start": 5.396,
+      "end": 5.77,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Use",
+      "start": 6.15,
+      "end": 6.83,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Get-Process",
+      "start": 6.86,
+      "end": 7.54,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "sorted",
+      "start": 7.57,
+      "end": 8.25,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "by",
+      "start": 8.28,
+      "end": 8.96,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "CPU",
+      "start": 8.99,
+      "end": 9.67,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "to",
+      "start": 9.7,
+      "end": 10.38,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "catch",
+      "start": 10.41,
+      "end": 11.09,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "runaway",
+      "start": 11.12,
+      "end": 11.8,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "apps,",
+      "start": 11.83,
+      "end": 12.51,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "and",
+      "start": 12.54,
+      "end": 13.22,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Clear-DnsClientCache",
+      "start": 13.25,
+      "end": 13.93,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "to",
+      "start": 13.96,
+      "end": 14.64,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "fix",
+      "start": 14.67,
+      "end": 15.35,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "broken",
+      "start": 15.38,
+      "end": 16.06,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "domains.",
+      "start": 16.09,
+      "end": 16.77,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Also",
+      "start": 17.15,
+      "end": 17.939,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "keep",
+      "start": 17.969,
+      "end": 18.758,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Get-Service",
+      "start": 18.788,
+      "end": 19.578,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "and",
+      "start": 19.608,
+      "end": 20.397,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "systeminfo",
+      "start": 20.427,
+      "end": 21.216,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "ready",
+      "start": 21.246,
+      "end": 22.035,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "to",
+      "start": 22.065,
+      "end": 22.855,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "audit",
+      "start": 22.885,
+      "end": 23.674,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "services",
+      "start": 23.704,
+      "end": 24.493,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "and",
+      "start": 24.523,
+      "end": 25.312,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Windows",
+      "start": 25.342,
+      "end": 26.132,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "specs",
+      "start": 26.162,
+      "end": 26.951,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "instantly.",
+      "start": 26.981,
+      "end": 27.77,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Save",
+      "start": 28.15,
+      "end": 28.725,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "this",
+      "start": 28.755,
+      "end": 29.329,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "post",
+      "start": 29.359,
+      "end": 29.934,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "and",
+      "start": 29.964,
+      "end": 30.538,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "follow",
+      "start": 30.568,
+      "end": 31.143,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "RJ",
+      "start": 31.173,
+      "end": 31.747,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "TechCare",
+      "start": 31.777,
+      "end": 32.352,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "for",
+      "start": 32.382,
+      "end": 32.956,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "more",
+      "start": 32.986,
+      "end": 33.561,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "automation",
+      "start": 33.591,
+      "end": 34.165,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "scripts.",
+      "start": 34.195,
+      "end": 34.77,
+      "confidence": 0.9,
+      "highlight": false
+    }
+  ],
+  "overlays": [],
+  "brand": {
+    "name": "RJ TechCare",
+    "website": "https://rjtechcare.tech",
+    "primaryColor": "#00d4ff",
+    "secondaryColor": "#6366f1",
+    "accentColor": "#10b981",
+    "logoUrl": "",
+    "watermarkEnabled": true,
+    "watermarkOpacity": 0.92,
+    "showIntro": true,
+    "showOutro": true,
+    "ctaText": "Follow for practical IT & tech tips!",
+    "socialHandle": "@rjtechcare",
+    "contactEmail": "",
+    "contactPhone": ""
+  },
+  "subtitles": {
+    "enabled": true,
+    "preset": "karaoke",
+    "fontSize": 44,
+    "position": "bottom",
+    "safeZoneBottom": 220,
+    "highlightColor": "#00d4ff",
+    "textColor": "#ffffff",
+    "maxWordsPerLine": 4,
+    "keywords": [
+      "PowerShell",
+      "Get-Process",
+      "DNS",
+      "Test-NetConnection",
+      "Windows"
+    ]
+  },
+  "avatar": {
+    "enabled": false,
+    "mediaType": "image",
+    "position": "bottom-right",
+    "size": 190,
+    "shape": "circle"
+  }
+}

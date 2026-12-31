@@ -1,0 +1,546 @@
+{
+  "projectId": "sample-how-dns-works",
+  "title": "How DNS Works",
+  "topic": "DNS Resolution Explained",
+  "templateId": "networking-explainers",
+  "theme": "cloud",
+  "language": "en",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInSeconds": 32,
+  "scenes": [
+    {
+      "id": "d1",
+      "badge": "NETWORKING 101",
+      "title": "How DNS Works in 30 Seconds",
+      "subtitle": "The phonebook of the entire internet",
+      "narration": "Every time you type a website name, DNS translates it into an IP address behind the scenes.",
+      "visualType": "title",
+      "startTime": 0,
+      "duration": 6,
+      "transition": "fade",
+      "object3d": "network-sphere",
+      "triggerKeywords": [
+        "DNS",
+        "IP"
+      ]
+    },
+    {
+      "id": "d2",
+      "badge": "RESOLUTION FLOW",
+      "title": "Browser to IP Address",
+      "narration": "Your browser asks the DNS resolver, which checks Root, TLD, and Authoritative servers to return the exact IP.",
+      "visualType": "network",
+      "startTime": 6,
+      "duration": 12,
+      "transition": "slide-up",
+      "diagramNodes": [
+        {
+          "id": "browser",
+          "label": "Your Browser",
+          "sublabel": "rjtechcare.tech",
+          "icon": "🌐",
+          "x": 18,
+          "y": 50
+        },
+        {
+          "id": "resolver",
+          "label": "DNS Resolver",
+          "sublabel": "ISP / 8.8.8.8",
+          "icon": "🧭",
+          "x": 50,
+          "y": 22
+        },
+        {
+          "id": "auth",
+          "label": "Authoritative DNS",
+          "sublabel": "Returns A Record",
+          "icon": "🗂️",
+          "x": 82,
+          "y": 50
+        },
+        {
+          "id": "web",
+          "label": "Web Server",
+          "sublabel": "HTTPS Port 443",
+          "icon": "⚡",
+          "x": 50,
+          "y": 78
+        }
+      ],
+      "diagramEdges": [
+        {
+          "from": "browser",
+          "to": "resolver",
+          "label": "1. Query"
+        },
+        {
+          "from": "resolver",
+          "to": "auth",
+          "label": "2. Lookup"
+        },
+        {
+          "from": "auth",
+          "to": "browser",
+          "label": "3. IP Addr"
+        },
+        {
+          "from": "browser",
+          "to": "web",
+          "label": "4. Connect"
+        }
+      ],
+      "triggerKeywords": [
+        "Resolver",
+        "Server"
+      ]
+    },
+    {
+      "id": "d3",
+      "badge": "TRY IT NOW",
+      "title": "Check Any Domain's IP",
+      "narration": "Test it yourself with nslookup in Command Prompt or PowerShell.",
+      "visualType": "terminal",
+      "startTime": 18,
+      "duration": 8,
+      "transition": "slide-left",
+      "terminalLines": [
+        {
+          "type": "cmd",
+          "text": "nslookup rjtechcare.tech",
+          "appearAt": 0.4
+        },
+        {
+          "type": "output",
+          "text": "Server:  dns.google (8.8.8.8)",
+          "appearAt": 1.8
+        },
+        {
+          "type": "success",
+          "text": "Resolved in 12 ms!",
+          "appearAt": 3.2
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "badge": "RJ TECHCARE",
+      "title": "Follow for Networking Visuals",
+      "subtitle": "Learn IT visually at rjtechcare.tech",
+      "narration": "Follow RJ TechCare for visual networking explainers.",
+      "visualType": "cta",
+      "startTime": 26,
+      "duration": 6,
+      "transition": "zoom"
+    }
+  ],
+  "words": [
+    {
+      "word": "Every",
+      "start": 0.15,
+      "end": 0.452,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "time",
+      "start": 0.482,
+      "end": 0.785,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "you",
+      "start": 0.815,
+      "end": 1.117,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "type",
+      "start": 1.147,
+      "end": 1.449,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "a",
+      "start": 1.479,
+      "end": 1.782,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "website",
+      "start": 1.812,
+      "end": 2.114,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "name,",
+      "start": 2.144,
+      "end": 2.446,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "DNS",
+      "start": 2.476,
+      "end": 2.779,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "translates",
+      "start": 2.809,
+      "end": 3.111,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "it",
+      "start": 3.141,
+      "end": 3.444,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "into",
+      "start": 3.474,
+      "end": 3.776,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "an",
+      "start": 3.806,
+      "end": 4.108,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "IP",
+      "start": 4.138,
+      "end": 4.441,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "address",
+      "start": 4.471,
+      "end": 4.773,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "behind",
+      "start": 4.803,
+      "end": 5.105,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "the",
+      "start": 5.135,
+      "end": 5.438,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "scenes.",
+      "start": 5.468,
+      "end": 5.77,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Your",
+      "start": 6.15,
+      "end": 6.767,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "browser",
+      "start": 6.797,
+      "end": 7.414,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "asks",
+      "start": 7.444,
+      "end": 8.062,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "the",
+      "start": 8.092,
+      "end": 8.709,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "DNS",
+      "start": 8.739,
+      "end": 9.356,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "resolver,",
+      "start": 9.386,
+      "end": 10.003,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "which",
+      "start": 10.033,
+      "end": 10.651,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "checks",
+      "start": 10.681,
+      "end": 11.298,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Root,",
+      "start": 11.328,
+      "end": 11.945,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "TLD,",
+      "start": 11.975,
+      "end": 12.592,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "and",
+      "start": 12.622,
+      "end": 13.239,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Authoritative",
+      "start": 13.269,
+      "end": 13.887,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "servers",
+      "start": 13.917,
+      "end": 14.534,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "to",
+      "start": 14.564,
+      "end": 15.181,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "return",
+      "start": 15.211,
+      "end": 15.828,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "the",
+      "start": 15.858,
+      "end": 16.476,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "exact",
+      "start": 16.506,
+      "end": 17.123,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "IP.",
+      "start": 17.153,
+      "end": 17.77,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "Test",
+      "start": 18.15,
+      "end": 18.885,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "it",
+      "start": 18.915,
+      "end": 19.65,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "yourself",
+      "start": 19.68,
+      "end": 20.415,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "with",
+      "start": 20.445,
+      "end": 21.18,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "nslookup",
+      "start": 21.21,
+      "end": 21.945,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "in",
+      "start": 21.975,
+      "end": 22.71,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Command",
+      "start": 22.74,
+      "end": 23.475,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Prompt",
+      "start": 23.505,
+      "end": 24.24,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "or",
+      "start": 24.27,
+      "end": 25.005,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "PowerShell.",
+      "start": 25.035,
+      "end": 25.77,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Follow",
+      "start": 26.15,
+      "end": 26.927,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "RJ",
+      "start": 26.957,
+      "end": 27.734,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "TechCare",
+      "start": 27.764,
+      "end": 28.541,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "for",
+      "start": 28.571,
+      "end": 29.349,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "visual",
+      "start": 29.379,
+      "end": 30.156,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "networking",
+      "start": 30.186,
+      "end": 30.963,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "explainers.",
+      "start": 30.993,
+      "end": 31.77,
+      "confidence": 0.9,
+      "highlight": false
+    }
+  ],
+  "overlays": [],
+  "brand": {
+    "name": "RJ TechCare",
+    "website": "https://rjtechcare.tech",
+    "primaryColor": "#00d4ff",
+    "secondaryColor": "#6366f1",
+    "accentColor": "#10b981",
+    "logoUrl": "",
+    "watermarkEnabled": true,
+    "watermarkOpacity": 0.92,
+    "showIntro": true,
+    "showOutro": true,
+    "ctaText": "Follow for practical IT & tech tips!",
+    "socialHandle": "@rjtechcare",
+    "contactEmail": "",
+    "contactPhone": ""
+  },
+  "subtitles": {
+    "enabled": true,
+    "preset": "karaoke",
+    "fontSize": 44,
+    "position": "bottom",
+    "safeZoneBottom": 220,
+    "highlightColor": "#00d4ff",
+    "textColor": "#ffffff",
+    "maxWordsPerLine": 4,
+    "keywords": [
+      "DNS",
+      "IP",
+      "Browser",
+      "Resolver",
+      "Root",
+      "Server"
+    ]
+  },
+  "avatar": {
+    "enabled": false,
+    "mediaType": "image",
+    "position": "bottom-right",
+    "size": 190,
+    "shape": "circle"
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "metadata": {
+    "engine": "acoustic-silence-aligner (FFmpeg)",
+    "duration": 25.379637
+  },
+  "words": [
+    {
+      "word": "Is",
+      "start": 0.05,
+      "end": 0.255,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "your",
+      "start": 0.255,
+      "end": 0.571,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "Windows",
+      "start": 0.571,
+      "end": 1.123,
+      "confidence": 0.86,
+      "highlight": true
+    },
+    {
+      "word": "PC",
+      "start": 1.123,
+      "end": 1.328,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "feeling",
+      "start": 1.328,
+      "end": 1.88,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "slow?",
+      "start": 1.88,
+      "end": 2.776,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "Here",
+      "start": 2.776,
+      "end": 3.092,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "are",
+      "start": 3.092,
+      "end": 3.328,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "three",
+      "start": 3.328,
+      "end": 3.723,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "quick",
+      "start": 3.723,
+      "end": 4.117,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "fixes",
+      "start": 4.117,
+      "end": 4.512,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "you",
+      "start": 4.512,
+      "end": 4.748,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "can",
+      "start": 4.748,
+      "end": 4.985,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "run",
+      "start": 4.985,
+      "end": 5.222,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "right",
+      "start": 5.222,
+      "end": 6.011,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "now.",
+      "start": 6.011,
+      "end": 6.691,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "First,",
+      "start": 6.691,
+      "end": 7.178,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "press",
+      "start": 7.178,
+      "end": 7.572,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "Control",
+      "start": 7.572,
+      "end": 8.125,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "Shift",
+      "start": 8.125,
+      "end": 8.519,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "Escape",
+      "start": 8.519,
+      "end": 8.992,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "to",
+      "start": 8.992,
+      "end": 9.197,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "open",
+      "start": 9.197,
+      "end": 9.513,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "Task",
+      "start": 9.513,
+      "end": 9.828,
+      "confidence": 0.86,
+      "highlight": true
+    },
+    {
+      "word": "Manager",
+      "start": 9.828,
+      "end": 10.381,
+      "confidence": 0.86,
+      "highlight": true
+    },
+    {
+      "word": "and",
+      "start": 10.381,
+      "end": 10.617,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "disable",
+      "start": 10.617,
+      "end": 11.169,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "heavy",
+      "start": 11.169,
+      "end": 11.564,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "startup",
+      "start": 11.564,
+      "end": 12.498,
+      "confidence": 0.86,
+      "highlight": true
+    },
+    {
+      "word": "apps.",
+      "start": 12.498,
+      "end": 12.998,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "Next,",
+      "start": 12.998,
+      "end": 13.406,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "run",
+      "start": 13.406,
+      "end": 13.643,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "sfc",
+      "start": 13.643,
+      "end": 13.879,
+      "confidence": 0.86,
+      "highlight": true
+    },
+    {
+      "word": "scannow",
+      "start": 13.879,
+      "end": 14.432,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "inside",
+      "start": 14.432,
+      "end": 14.905,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "PowerShell",
+      "start": 14.905,
+      "end": 15.694,
+      "confidence": 0.86,
+      "highlight": true
+    },
+    {
+      "word": "to",
+      "start": 15.694,
+      "end": 15.899,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "repair",
+      "start": 15.899,
+      "end": 16.372,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "corrupted",
+      "start": 16.372,
+      "end": 17.082,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "system",
+      "start": 17.082,
+      "end": 17.555,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "files",
+      "start": 17.555,
+      "end": 17.95,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "automatically.",
+      "start": 17.95,
+      "end": 19.557,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "Follow",
+      "start": 19.557,
+      "end": 20.03,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "RJ",
+      "start": 20.03,
+      "end": 20.235,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "TechCare",
+      "start": 20.235,
+      "end": 20.866,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "for",
+      "start": 20.866,
+      "end": 21.103,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "practical",
+      "start": 21.103,
+      "end": 21.813,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "Windows",
+      "start": 21.813,
+      "end": 22.365,
+      "confidence": 0.86,
+      "highlight": true
+    },
+    {
+      "word": "tips",
+      "start": 22.365,
+      "end": 22.681,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "and",
+      "start": 22.681,
+      "end": 22.917,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "visit",
+      "start": 22.917,
+      "end": 23.312,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "rjtechcare.tech",
+      "start": 23.312,
+      "end": 24.416,
+      "confidence": 0.86,
+      "highlight": false
+    },
+    {
+      "word": "today.",
+      "start": 24.416,
+      "end": 24.995,
+      "confidence": 0.86,
+      "highlight": false
+    }
+  ]
+}

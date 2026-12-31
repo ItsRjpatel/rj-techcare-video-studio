@@ -1,0 +1,623 @@
+{
+  "projectId": "sample-windows-shortcuts",
+  "title": "Five Windows Keyboard Shortcuts",
+  "topic": "Windows Productivity Shortcuts",
+  "templateId": "keyboard-shortcuts",
+  "theme": "dark",
+  "language": "hinglish",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInSeconds": 30,
+  "scenes": [
+    {
+      "id": "k1",
+      "badge": "PRODUCTIVITY",
+      "title": "5 Windows Keyboard Shortcuts",
+      "subtitle": "Ye shortcuts aapka daily time bachayenge!",
+      "narration": "Agar aap roz Windows use karte hain, toh ye paanch keyboard shortcuts zaroor yaad rakho.",
+      "visualType": "title",
+      "startTime": 0,
+      "duration": 5.5,
+      "transition": "fade",
+      "object3d": "torus",
+      "triggerKeywords": [
+        "Windows",
+        "shortcuts"
+      ]
+    },
+    {
+      "id": "k2",
+      "badge": "SET 1",
+      "title": "Speed & Capture Combos",
+      "narration": "Windows V se clipboard history khulti hai, aur Windows Shift S se instant screenshot snip milta hai.",
+      "visualType": "shortcut",
+      "startTime": 5.5,
+      "duration": 9,
+      "transition": "slide-up",
+      "shortcuts": [
+        {
+          "keys": [
+            "Win",
+            "V"
+          ],
+          "label": "Clipboard History"
+        },
+        {
+          "keys": [
+            "Win",
+            "Shift",
+            "S"
+          ],
+          "label": "Instant Screen Snip"
+        },
+        {
+          "keys": [
+            "Win",
+            "D"
+          ],
+          "label": "Show Desktop Fast"
+        }
+      ],
+      "triggerKeywords": [
+        "Clipboard",
+        "Snip"
+      ]
+    },
+    {
+      "id": "k3",
+      "badge": "SET 2",
+      "title": "Security & Rescue Combos",
+      "narration": "PC hang ho toh Control Shift Escape dabao, aur desk se uthne se pehle Windows L se lock karo.",
+      "visualType": "shortcut",
+      "startTime": 14.5,
+      "duration": 9.5,
+      "transition": "slide-left",
+      "shortcuts": [
+        {
+          "keys": [
+            "Ctrl",
+            "Shift",
+            "Esc"
+          ],
+          "label": "Open Task Manager"
+        },
+        {
+          "keys": [
+            "Win",
+            "L"
+          ],
+          "label": "Lock PC Instantly"
+        }
+      ],
+      "triggerKeywords": [
+        "Task",
+        "Lock"
+      ]
+    },
+    {
+      "id": "k4",
+      "badge": "RJ TECHCARE",
+      "title": "Save & Share Karo!",
+      "subtitle": "Daily tech reels • rjtechcare.tech",
+      "narration": "Is reel ko save karo aur RJ TechCare ko follow karo daily tech tips ke liye.",
+      "visualType": "cta",
+      "startTime": 24,
+      "duration": 6,
+      "transition": "zoom"
+    }
+  ],
+  "words": [
+    {
+      "word": "Agar",
+      "start": 0.15,
+      "end": 0.463,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "aap",
+      "start": 0.493,
+      "end": 0.807,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "roz",
+      "start": 0.837,
+      "end": 1.15,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Windows",
+      "start": 1.18,
+      "end": 1.493,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "use",
+      "start": 1.523,
+      "end": 1.837,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "karte",
+      "start": 1.867,
+      "end": 2.18,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "hain,",
+      "start": 2.21,
+      "end": 2.523,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "toh",
+      "start": 2.553,
+      "end": 2.867,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "ye",
+      "start": 2.897,
+      "end": 3.21,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "paanch",
+      "start": 3.24,
+      "end": 3.553,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "keyboard",
+      "start": 3.583,
+      "end": 3.897,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "shortcuts",
+      "start": 3.927,
+      "end": 4.24,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "zaroor",
+      "start": 4.27,
+      "end": 4.583,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "yaad",
+      "start": 4.613,
+      "end": 4.927,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "rakho.",
+      "start": 4.957,
+      "end": 5.27,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Windows",
+      "start": 5.65,
+      "end": 6.129,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "V",
+      "start": 6.159,
+      "end": 6.638,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "se",
+      "start": 6.668,
+      "end": 7.146,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "clipboard",
+      "start": 7.176,
+      "end": 7.655,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "history",
+      "start": 7.685,
+      "end": 8.164,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "khulti",
+      "start": 8.194,
+      "end": 8.673,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "hai,",
+      "start": 8.703,
+      "end": 9.182,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "aur",
+      "start": 9.212,
+      "end": 9.691,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Windows",
+      "start": 9.721,
+      "end": 10.199,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "Shift",
+      "start": 10.229,
+      "end": 10.708,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "S",
+      "start": 10.738,
+      "end": 11.217,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "se",
+      "start": 11.247,
+      "end": 11.726,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "instant",
+      "start": 11.756,
+      "end": 12.235,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "screenshot",
+      "start": 12.265,
+      "end": 12.744,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "snip",
+      "start": 12.774,
+      "end": 13.252,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "milta",
+      "start": 13.282,
+      "end": 13.761,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "hai.",
+      "start": 13.791,
+      "end": 14.27,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "PC",
+      "start": 14.65,
+      "end": 15.102,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "hang",
+      "start": 15.132,
+      "end": 15.583,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "ho",
+      "start": 15.613,
+      "end": 16.065,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "toh",
+      "start": 16.095,
+      "end": 16.546,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Control",
+      "start": 16.576,
+      "end": 17.028,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Shift",
+      "start": 17.058,
+      "end": 17.509,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Escape",
+      "start": 17.539,
+      "end": 17.991,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "dabao,",
+      "start": 18.021,
+      "end": 18.473,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "aur",
+      "start": 18.503,
+      "end": 18.954,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "desk",
+      "start": 18.984,
+      "end": 19.436,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "se",
+      "start": 19.466,
+      "end": 19.917,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "uthne",
+      "start": 19.947,
+      "end": 20.399,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "se",
+      "start": 20.429,
+      "end": 20.881,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "pehle",
+      "start": 20.911,
+      "end": 21.362,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Windows",
+      "start": 21.392,
+      "end": 21.844,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "L",
+      "start": 21.874,
+      "end": 22.325,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "se",
+      "start": 22.355,
+      "end": 22.807,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "lock",
+      "start": 22.837,
+      "end": 23.288,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "karo.",
+      "start": 23.318,
+      "end": 23.77,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Is",
+      "start": 24.15,
+      "end": 24.473,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "reel",
+      "start": 24.503,
+      "end": 24.826,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "ko",
+      "start": 24.856,
+      "end": 25.179,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "save",
+      "start": 25.209,
+      "end": 25.532,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "karo",
+      "start": 25.562,
+      "end": 25.886,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "aur",
+      "start": 25.916,
+      "end": 26.239,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "RJ",
+      "start": 26.269,
+      "end": 26.592,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "TechCare",
+      "start": 26.622,
+      "end": 26.945,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "ko",
+      "start": 26.975,
+      "end": 27.298,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "follow",
+      "start": 27.328,
+      "end": 27.651,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "karo",
+      "start": 27.681,
+      "end": 28.004,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "daily",
+      "start": 28.034,
+      "end": 28.357,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "tech",
+      "start": 28.387,
+      "end": 28.711,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "tips",
+      "start": 28.741,
+      "end": 29.064,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "ke",
+      "start": 29.094,
+      "end": 29.417,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "liye.",
+      "start": 29.447,
+      "end": 29.77,
+      "confidence": 0.9,
+      "highlight": false
+    }
+  ],
+  "overlays": [],
+  "brand": {
+    "name": "RJ TechCare",
+    "website": "https://rjtechcare.tech",
+    "primaryColor": "#00d4ff",
+    "secondaryColor": "#6366f1",
+    "accentColor": "#10b981",
+    "logoUrl": "",
+    "watermarkEnabled": true,
+    "watermarkOpacity": 0.92,
+    "showIntro": true,
+    "showOutro": true,
+    "ctaText": "Follow for practical IT & tech tips!",
+    "socialHandle": "@rjtechcare",
+    "contactEmail": "",
+    "contactPhone": ""
+  },
+  "subtitles": {
+    "enabled": true,
+    "preset": "karaoke",
+    "fontSize": 44,
+    "position": "bottom",
+    "safeZoneBottom": 220,
+    "highlightColor": "#00d4ff",
+    "textColor": "#ffffff",
+    "maxWordsPerLine": 4,
+    "keywords": [
+      "Windows",
+      "Shortcuts",
+      "Clipboard",
+      "Snip",
+      "Lock",
+      "Task"
+    ]
+  },
+  "avatar": {
+    "enabled": false,
+    "mediaType": "image",
+    "position": "bottom-right",
+    "size": 190,
+    "shape": "circle"
+  }
+}

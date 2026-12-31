@@ -1,0 +1,19 @@
+# RJ TechCare AI Video Studio - Python Backend Dependencies
+# All packages are free and open-source with commercial-friendly licenses (see docs/LICENSES.md).
+
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+python-multipart>=0.0.9
+aiofiles>=23.2.1
+httpx>=0.27.0
+pillow>=10.3.0
+numpy>=1.26.0
+pytest>=8.0.0
+
+# Optional local AI speech recognition (recommended; CPU int8 optimized for Ryzen 5 5625U / 16GB RAM)
+# Installed automatically by setup.ps1 when requested or via pip:
+# faster-whisper>=1.0.3
+
+# Optional local neural TTS (free, MIT/Apache-2.0)
+# piper-tts>=1.2.0

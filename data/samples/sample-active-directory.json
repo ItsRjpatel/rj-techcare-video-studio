@@ -1,0 +1,551 @@
+{
+  "projectId": "sample-active-directory",
+  "title": "Active Directory Explained",
+  "topic": "Windows Server Active Directory",
+  "templateId": "windows-server-tutorials",
+  "theme": "slate",
+  "language": "en",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInSeconds": 34,
+  "scenes": [
+    {
+      "id": "a1",
+      "badge": "WINDOWS SERVER",
+      "title": "Active Directory Explained",
+      "subtitle": "How companies manage 10,000+ PCs",
+      "narration": "How does one IT admin manage thousands of office PCs? With Active Directory.",
+      "visualType": "title",
+      "startTime": 0,
+      "duration": 6,
+      "transition": "fade",
+      "object3d": "server-rack",
+      "triggerKeywords": [
+        "Active",
+        "Directory"
+      ]
+    },
+    {
+      "id": "a2",
+      "badge": "ARCHITECTURE",
+      "title": "Domain Controller & GPO Flow",
+      "narration": "A Domain Controller stores user identities, verifies logins via Kerberos, and pushes Group Policy rules to every machine.",
+      "visualType": "architecture",
+      "startTime": 6,
+      "duration": 12,
+      "transition": "slide-up",
+      "diagramNodes": [
+        {
+          "id": "dc",
+          "label": "Domain Controller",
+          "sublabel": "AD DS + DNS",
+          "icon": "🏛️",
+          "x": 50,
+          "y": 20
+        },
+        {
+          "id": "ou",
+          "label": "OUs & Users",
+          "sublabel": "Sales / IT / HR",
+          "icon": "👥",
+          "x": 20,
+          "y": 65
+        },
+        {
+          "id": "gpo",
+          "label": "Group Policy",
+          "sublabel": "Security Rules",
+          "icon": "🛡️",
+          "x": 50,
+          "y": 65
+        },
+        {
+          "id": "ws",
+          "label": "Client PCs",
+          "sublabel": "Windows 11",
+          "icon": "💻",
+          "x": 80,
+          "y": 65
+        }
+      ],
+      "diagramEdges": [
+        {
+          "from": "dc",
+          "to": "ou",
+          "label": "Identity"
+        },
+        {
+          "from": "dc",
+          "to": "gpo",
+          "label": "Policies"
+        },
+        {
+          "from": "gpo",
+          "to": "ws",
+          "label": "Apply"
+        }
+      ],
+      "triggerKeywords": [
+        "Domain",
+        "Controller",
+        "Kerberos"
+      ]
+    },
+    {
+      "id": "a3",
+      "badge": "ENTERPRISE IMPACT",
+      "title": "Why Every Business Needs AD",
+      "narration": "Centralized passwords, instant permissions, automated wallpaper or security lockdowns, and zero manual visits.",
+      "visualType": "comparison",
+      "startTime": 18,
+      "duration": 10,
+      "transition": "slide-left",
+      "beforeLabel": "Workgroup Chaos",
+      "afterLabel": "Active Directory",
+      "beforeItems": [
+        "Local accounts per PC",
+        "Manual policy setup",
+        "No central lockouts"
+      ],
+      "afterItems": [
+        "One login everywhere",
+        "Central Group Policy",
+        "Instant access control"
+      ]
+    },
+    {
+      "id": "a4",
+      "badge": "RJ TECHCARE",
+      "title": "Master Windows Server",
+      "subtitle": "Guides & labs at rjtechcare.tech",
+      "narration": "Follow RJ TechCare for Windows Server, Intune, and Azure tutorials.",
+      "visualType": "cta",
+      "startTime": 28,
+      "duration": 6,
+      "transition": "zoom"
+    }
+  ],
+  "words": [
+    {
+      "word": "How",
+      "start": 0.15,
+      "end": 0.555,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "does",
+      "start": 0.585,
+      "end": 0.989,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "one",
+      "start": 1.019,
+      "end": 1.424,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "IT",
+      "start": 1.454,
+      "end": 1.858,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "admin",
+      "start": 1.888,
+      "end": 2.293,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "manage",
+      "start": 2.323,
+      "end": 2.728,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "thousands",
+      "start": 2.758,
+      "end": 3.162,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "of",
+      "start": 3.192,
+      "end": 3.597,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "office",
+      "start": 3.627,
+      "end": 4.032,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "PCs?",
+      "start": 4.062,
+      "end": 4.466,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "With",
+      "start": 4.496,
+      "end": 4.901,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Active",
+      "start": 4.931,
+      "end": 5.335,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "Directory.",
+      "start": 5.365,
+      "end": 5.77,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "A",
+      "start": 6.15,
+      "end": 6.767,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Domain",
+      "start": 6.797,
+      "end": 7.414,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "Controller",
+      "start": 7.444,
+      "end": 8.062,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "stores",
+      "start": 8.092,
+      "end": 8.709,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "user",
+      "start": 8.739,
+      "end": 9.356,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "identities,",
+      "start": 9.386,
+      "end": 10.003,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "verifies",
+      "start": 10.033,
+      "end": 10.651,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "logins",
+      "start": 10.681,
+      "end": 11.298,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "via",
+      "start": 11.328,
+      "end": 11.945,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Kerberos,",
+      "start": 11.975,
+      "end": 12.592,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "and",
+      "start": 12.622,
+      "end": 13.239,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "pushes",
+      "start": 13.269,
+      "end": 13.887,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Group",
+      "start": 13.917,
+      "end": 14.534,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Policy",
+      "start": 14.564,
+      "end": 15.181,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "rules",
+      "start": 15.211,
+      "end": 15.828,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "to",
+      "start": 15.858,
+      "end": 16.476,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "every",
+      "start": 16.506,
+      "end": 17.123,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "machine.",
+      "start": 17.153,
+      "end": 17.77,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Centralized",
+      "start": 18.15,
+      "end": 18.862,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "passwords,",
+      "start": 18.892,
+      "end": 19.605,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "instant",
+      "start": 19.635,
+      "end": 20.347,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "permissions,",
+      "start": 20.377,
+      "end": 21.089,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "automated",
+      "start": 21.119,
+      "end": 21.832,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "wallpaper",
+      "start": 21.862,
+      "end": 22.574,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "or",
+      "start": 22.604,
+      "end": 23.316,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "security",
+      "start": 23.346,
+      "end": 24.058,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "lockdowns,",
+      "start": 24.088,
+      "end": 24.801,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "and",
+      "start": 24.831,
+      "end": 25.543,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "zero",
+      "start": 25.573,
+      "end": 26.285,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "manual",
+      "start": 26.315,
+      "end": 27.028,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "visits.",
+      "start": 27.058,
+      "end": 27.77,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Follow",
+      "start": 28.15,
+      "end": 28.685,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "RJ",
+      "start": 28.715,
+      "end": 29.25,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "TechCare",
+      "start": 29.28,
+      "end": 29.815,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "for",
+      "start": 29.845,
+      "end": 30.38,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Windows",
+      "start": 30.41,
+      "end": 30.945,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Server,",
+      "start": 30.975,
+      "end": 31.51,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Intune,",
+      "start": 31.54,
+      "end": 32.075,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "and",
+      "start": 32.105,
+      "end": 32.64,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Azure",
+      "start": 32.67,
+      "end": 33.205,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "tutorials.",
+      "start": 33.235,
+      "end": 33.77,
+      "confidence": 0.9,
+      "highlight": false
+    }
+  ],
+  "overlays": [],
+  "brand": {
+    "name": "RJ TechCare",
+    "website": "https://rjtechcare.tech",
+    "primaryColor": "#00d4ff",
+    "secondaryColor": "#6366f1",
+    "accentColor": "#10b981",
+    "logoUrl": "",
+    "watermarkEnabled": true,
+    "watermarkOpacity": 0.92,
+    "showIntro": true,
+    "showOutro": true,
+    "ctaText": "Follow for practical IT & tech tips!",
+    "socialHandle": "@rjtechcare",
+    "contactEmail": "",
+    "contactPhone": ""
+  },
+  "subtitles": {
+    "enabled": true,
+    "preset": "karaoke",
+    "fontSize": 44,
+    "position": "bottom",
+    "safeZoneBottom": 220,
+    "highlightColor": "#00d4ff",
+    "textColor": "#ffffff",
+    "maxWordsPerLine": 4,
+    "keywords": [
+      "Active",
+      "Directory",
+      "Domain",
+      "Controller",
+      "GPO",
+      "Kerberos"
+    ]
+  },
+  "avatar": {
+    "enabled": false,
+    "mediaType": "image",
+    "position": "bottom-right",
+    "size": 190,
+    "shape": "circle"
+  }
+}

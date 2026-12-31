@@ -1,0 +1,28 @@
+{
+  "name": "rj-techcare-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Programmatic deterministic video rendering engine for RJ TechCare AI Video Studio",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/cli": "4.0.256",
+    "@remotion/player": "4.0.256",
+    "@remotion/renderer": "4.0.256",
+    "gsap": "^3.12.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.256",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@types/three": "^0.169.0",
+    "typescript": "^5.6.3"
+  }
+}

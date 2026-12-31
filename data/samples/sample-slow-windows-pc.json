@@ -1,0 +1,530 @@
+{
+  "projectId": "sample-slow-windows-pc",
+  "title": "Make Your Slow Windows PC Faster",
+  "topic": "Windows Performance Optimization",
+  "templateId": "windows-tips",
+  "theme": "dark",
+  "language": "en",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInSeconds": 30,
+  "scenes": [
+    {
+      "id": "s1",
+      "badge": "WINDOWS 11 TIP",
+      "title": "Make Your Slow Windows PC Faster",
+      "subtitle": "3 instant fixes — zero paid software!",
+      "narration": "Is your Windows PC feeling slow? Here are three quick fixes you can run right now.",
+      "visualType": "title",
+      "startTime": 0,
+      "duration": 6,
+      "transition": "fade",
+      "object3d": "chip",
+      "triggerKeywords": [
+        "Windows",
+        "slow"
+      ],
+      "cameraMotion": "zoom-in"
+    },
+    {
+      "id": "s2",
+      "badge": "STEP 01",
+      "title": "Disable Heavy Startup Apps",
+      "narration": "First, press Control Shift Escape to open Task Manager and disable heavy startup apps.",
+      "visualType": "shortcut",
+      "startTime": 6,
+      "duration": 7.5,
+      "transition": "slide-up",
+      "shortcuts": [
+        {
+          "keys": [
+            "Ctrl",
+            "Shift",
+            "Esc"
+          ],
+          "label": "Open Task Manager"
+        },
+        {
+          "keys": [
+            "Win",
+            "R"
+          ],
+          "label": "Clean temp files"
+        }
+      ],
+      "triggerKeywords": [
+        "Task",
+        "Manager",
+        "startup"
+      ]
+    },
+    {
+      "id": "s3",
+      "badge": "STEP 02",
+      "title": "Repair Windows System Files",
+      "subtitle": "PowerShell — Administrator",
+      "narration": "Next, run sfc scannow inside PowerShell to repair corrupted system files automatically.",
+      "visualType": "terminal",
+      "startTime": 13.5,
+      "duration": 9.5,
+      "transition": "slide-left",
+      "terminalLines": [
+        {
+          "type": "comment",
+          "text": "# Check & repair protected OS files",
+          "appearAt": 0.2
+        },
+        {
+          "type": "cmd",
+          "text": "sfc /scannow",
+          "appearAt": 0.7
+        },
+        {
+          "type": "output",
+          "text": "Verification 100% complete.",
+          "appearAt": 3.4
+        },
+        {
+          "type": "success",
+          "text": "System files repaired successfully!",
+          "appearAt": 4.9
+        }
+      ],
+      "triggerKeywords": [
+        "sfc",
+        "PowerShell"
+      ]
+    },
+    {
+      "id": "s4",
+      "badge": "RJ TECHCARE",
+      "title": "Follow for Daily IT Tips",
+      "subtitle": "Save this reel & visit rjtechcare.tech",
+      "narration": "Follow RJ TechCare for practical Windows tips and visit rjtechcare.tech today.",
+      "visualType": "cta",
+      "startTime": 23,
+      "duration": 7,
+      "transition": "zoom",
+      "triggerKeywords": [
+        "TechCare"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "Is",
+      "start": 0.15,
+      "end": 0.473,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "your",
+      "start": 0.503,
+      "end": 0.826,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Windows",
+      "start": 0.856,
+      "end": 1.179,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "PC",
+      "start": 1.209,
+      "end": 1.532,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "feeling",
+      "start": 1.562,
+      "end": 1.886,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "slow?",
+      "start": 1.916,
+      "end": 2.239,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Here",
+      "start": 2.269,
+      "end": 2.592,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "are",
+      "start": 2.622,
+      "end": 2.945,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "three",
+      "start": 2.975,
+      "end": 3.298,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "quick",
+      "start": 3.328,
+      "end": 3.651,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "fixes",
+      "start": 3.681,
+      "end": 4.004,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "you",
+      "start": 4.034,
+      "end": 4.358,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "can",
+      "start": 4.388,
+      "end": 4.711,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "run",
+      "start": 4.741,
+      "end": 5.064,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "right",
+      "start": 5.094,
+      "end": 5.417,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "now.",
+      "start": 5.447,
+      "end": 5.77,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "First,",
+      "start": 6.15,
+      "end": 6.631,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "press",
+      "start": 6.661,
+      "end": 7.141,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Control",
+      "start": 7.171,
+      "end": 7.652,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Shift",
+      "start": 7.682,
+      "end": 8.163,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Escape",
+      "start": 8.193,
+      "end": 8.674,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "to",
+      "start": 8.704,
+      "end": 9.184,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "open",
+      "start": 9.214,
+      "end": 9.695,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Task",
+      "start": 9.725,
+      "end": 10.206,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "Manager",
+      "start": 10.236,
+      "end": 10.716,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "and",
+      "start": 10.746,
+      "end": 11.227,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "disable",
+      "start": 11.257,
+      "end": 11.738,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "heavy",
+      "start": 11.768,
+      "end": 12.249,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "startup",
+      "start": 12.279,
+      "end": 12.759,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "apps.",
+      "start": 12.789,
+      "end": 13.27,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Next,",
+      "start": 13.65,
+      "end": 14.383,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "run",
+      "start": 14.412,
+      "end": 15.145,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "sfc",
+      "start": 15.175,
+      "end": 15.908,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "scannow",
+      "start": 15.938,
+      "end": 16.67,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "inside",
+      "start": 16.7,
+      "end": 17.433,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "PowerShell",
+      "start": 17.463,
+      "end": 18.195,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "to",
+      "start": 18.225,
+      "end": 18.957,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "repair",
+      "start": 18.988,
+      "end": 19.72,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "corrupted",
+      "start": 19.75,
+      "end": 20.483,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "system",
+      "start": 20.513,
+      "end": 21.245,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "files",
+      "start": 21.275,
+      "end": 22.008,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "automatically.",
+      "start": 22.038,
+      "end": 22.77,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Follow",
+      "start": 23.15,
+      "end": 23.725,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "RJ",
+      "start": 23.755,
+      "end": 24.329,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "TechCare",
+      "start": 24.359,
+      "end": 24.934,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "for",
+      "start": 24.964,
+      "end": 25.538,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "practical",
+      "start": 25.568,
+      "end": 26.143,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "Windows",
+      "start": 26.173,
+      "end": 26.747,
+      "confidence": 0.9,
+      "highlight": true
+    },
+    {
+      "word": "tips",
+      "start": 26.777,
+      "end": 27.352,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "and",
+      "start": 27.382,
+      "end": 27.956,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "visit",
+      "start": 27.986,
+      "end": 28.561,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "rjtechcare.tech",
+      "start": 28.591,
+      "end": 29.165,
+      "confidence": 0.9,
+      "highlight": false
+    },
+    {
+      "word": "today.",
+      "start": 29.195,
+      "end": 29.77,
+      "confidence": 0.9,
+      "highlight": false
+    }
+  ],
+  "overlays": [],
+  "brand": {
+    "name": "RJ TechCare",
+    "website": "https://rjtechcare.tech",
+    "primaryColor": "#00d4ff",
+    "secondaryColor": "#6366f1",
+    "accentColor": "#10b981",
+    "logoUrl": "",
+    "watermarkEnabled": true,
+    "watermarkOpacity": 0.92,
+    "showIntro": true,
+    "showOutro": true,
+    "ctaText": "Follow for practical IT & tech tips!",
+    "socialHandle": "@rjtechcare",
+    "contactEmail": "",
+    "contactPhone": ""
+  },
+  "subtitles": {
+    "enabled": true,
+    "preset": "karaoke",
+    "fontSize": 44,
+    "position": "bottom",
+    "safeZoneBottom": 220,
+    "highlightColor": "#00d4ff",
+    "textColor": "#ffffff",
+    "maxWordsPerLine": 4,
+    "keywords": [
+      "Windows",
+      "Task",
+      "Manager",
+      "startup",
+      "sfc",
+      "PowerShell",
+      "faster"
+    ]
+  },
+  "avatar": {
+    "enabled": false,
+    "mediaType": "image",
+    "position": "bottom-right",
+    "size": 190,
+    "shape": "circle"
+  }
+}

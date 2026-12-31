@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+remotion/node_modules/
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Build & caches
+frontend/dist/
+remotion/build/
+.pytest_cache/
+.remotion/
+
+# Local runtime state & secrets
+.env
+.env.*
+data/studio.db
+data/studio.db-wal
+data/studio.db-shm
+data/temp/
+data/hardware_profile.json
+data/exports/captions_*
+data/samples/*_render_props.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Keep sample video & exports visible in repo
+!data/renders/sample_slow_windows_pc_30s.mp4
+!data/renders/sample_slow_windows_pc_thumb.jpg
+!data/renders/frame_s*.jpg
+!data/exports/sample_slow_windows_pc.*
+!data/samples/sample-*.json
